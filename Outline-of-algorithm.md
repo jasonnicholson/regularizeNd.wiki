@@ -12,3 +12,7 @@ Find: the values at the output grid locations such that there is a balance of go
 7. Use the backslash operator to solve. 
 
 Notes, check into if Cuthill-McKee is necessary with the backslash operator.
+
+Benchmark SuiteSparse vs. the backslash operator for the least squares problem. Use a large rectangular matrix from [http://www.cise.ufl.edu/research/sparse/matrices/](here) as a starting benchmark. Compare amd, metis, etc, for matrix reordering.
+
+Consider using SuiteSparse as an alternative if it is significantly faster than the backslash operator.
