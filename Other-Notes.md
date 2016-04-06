@@ -1,9 +1,3 @@
-I am putting the code for regularizeNd here:
-https://github.com/jasonnicholson/regularizeNd/
-
-My outline of the algorithm is here:
-https://github.com/jasonnicholson/regularizeNd/wiki/Outline-of-algorithm
-
 I have been researching several aspects of writing an nD version of regularizeData3d.
 
 1. Reordering of the sparse matrix. I have found that the MATLAB backslash operator uses the SuiteSparseQR solver for the least squares problem, min(||Ax-b||). The SuiteSparseQR solver uses COLAMD for reordering which you can find out by examining the spparms.m function code. spparms.m says:
